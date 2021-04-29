@@ -1,0 +1,1 @@
+# Hackaton: Odhaľovanie anomálií v zdravotníctve za pomoci umelej inteligencie 2021
