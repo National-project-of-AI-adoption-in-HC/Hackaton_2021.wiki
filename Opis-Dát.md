@@ -52,7 +52,7 @@ Ich vzájomné previazanie nájdete nižšie. Ďalej nájdete detailný popis je
 Poznámka - štandardná dávka lieku je zákonom stanovená, viď [https://www.zakonypreludi.sk/zz/2011-435](Vyhláška č. 435/2011 Z. z.)
 
 
-Hospitalizácie s DRG (HOSP.csv)
+## Hospitalizácie s DRG (HOSP.csv)
 - cas: obdobie kedy bol poistenec hospitalizovaný v tvare YYYYMM
 - pacient: id pacienta 
 - datum_prijatie: v  tvare  YYYYMM
