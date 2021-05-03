@@ -1,0 +1,1 @@
+Štatistika dát
