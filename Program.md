@@ -1,1 +1,1 @@
-![Program](https://github.com/National-project-of-AI-adoption-in-HC/Hackaton_2021/blob/main/program.jpg)
+![Program](https://github.com/National-project-of-AI-adoption-in-HC/Hackaton_2021/blob/main/images/program.jpg)
