@@ -43,3 +43,13 @@
 | Počet lekárov odosielateľov | 18205 |
 | Počet PZS odosielateľov | 14665 |
 | Priemerný počet balení | 4.277500680548763 |
+
+# Základné štatistické informácie o hospitalizáciách v tabuľke HOSP
+|Názov|Hodnota|
+|-|-:|
+| Počet záznamov | 605141 |
+| Počet pacientov | 275506 |
+| Počet PZS | 1226 |
+| Počet unikátnych DRG | 1120 |
+| Počet hlavných diagnóz | 6546 |
+| Priemerný počet dní hospitalizácie | 9.216166506179492 |
