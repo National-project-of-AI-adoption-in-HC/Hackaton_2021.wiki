@@ -32,3 +32,14 @@
 | 5 | 252 | 861767 | 64 | 18940 | 297 | 213876 | 1 | 1726142 |
 
 
+# Základné štatistické informácie o liekoch v tabuľke LIEKY
+|Názov|Hodnota|
+|-|-:|
+| Počet záznamov | 49423350 |
+| Počet pacientov | 868978 |
+| Počet lekární | 2541 |
+| Počet ambulancií | 15730 |
+| Počet lekárov | 21173 |
+| Počet lekárov odosielateľov | 18205 |
+| Počet PZS odosielateľov | 14665 |
+| Priemerný počet balení | 4.277500680548763 |
